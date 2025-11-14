@@ -1,0 +1,9 @@
+build/
+bin/
+.vs/
+*.exe
+*.out
+*.o
+*.dll
+*.so
+*.a
